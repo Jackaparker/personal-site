@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jackson Parker</title>
+<meta name="description" content="Jackson Parker. Founder of Calx. Building flight software. Incoming Aerospace Engineering and Applied Physics at Mississippi State.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b0b0c);--ink:light-dark(#0b0b0c,#f4f4f5);--mute:light-dark(#6b6b70,#9a9aa1);--line:light-dark(#ececee,#222225);--soft:light-dark(#f5f5f6,#161618)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+main{max-width:720px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:"Inter Tight",Inter,system-ui,sans-serif;margin:0;letter-spacing:-.02em}
+p{margin:0 0 1em}
+a{color:inherit}
+section{padding:64px 0 0}
+h2{font-size:22px;font-weight:600;margin-bottom:20px}
+.mute{color:var(--mute)}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+
+<style>
+header{display:flex;justify-content:space-between;align-items:center;padding:28px 0}
+header b{font:700 17px "Inter Tight",Inter,sans-serif;letter-spacing:-.01em}
+header nav{display:flex;gap:4px}
+header nav a{text-decoration:none;color:var(--mute);font-size:15px;padding:10px 12px;border-radius:8px}
+header nav a:hover{color:var(--ink);background:var(--soft)}
+.top{padding:64px 0 0}
+.top h1{font-size:clamp(38px,6.4vw,58px);font-weight:700;line-height:1.04;letter-spacing:-.035em;margin-bottom:24px}
+.top .sub{font-size:20px;color:var(--mute);max-width:36ch}
+.top .sub b{color:var(--ink);font-weight:500}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:32px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;font-weight:500;text-decoration:none;border:1px solid var(--line)}
+.btn.pri{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn:hover{border-color:var(--ink)}
+.now{margin-top:48px;padding:18px 20px;background:var(--soft);border-radius:14px;display:flex;gap:14px;align-items:baseline}
+.now i{flex:none;width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 4px color-mix(in srgb,#22c55e 20%,transparent);transform:translateY(-2px)}
+.now p{margin:0}
+.now b{font-weight:500}
+</style>
+<header><b>Jackson Parker</b><nav><a href="#building">Building</a><a href="#writing">Writing</a><a href="#contact">Contact</a></nav></header>
+
+<div class="top">
+  <h1>I build flight software, and products people actually use.</h1>
+  <p class="sub">Founder of <b>Calx</b>, used by 500+ people. Incoming <b>Aerospace Engineering + Applied Physics</b> at Mississippi State. Shipping from Ocean Springs, MS.</p>
+  <div class="cta"><a class="btn pri" href="mailto:jacksonaidenparker@gmail.com">Email me</a><a class="btn" href="https://calxmath.com/">Try Calx ↗</a></div>
+  <div class="now"><i></i><p><b>Right now:</b> <span class="mute">building my own sensor fusion filter and racing it against a Kalman filter on real flight data.</span></p></div>
+</div>
+
+<style>
+.cards{display:grid;gap:12px}
+.card{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 20px;padding:20px;border:1px solid var(--line);border-radius:14px;text-decoration:none;transition:border-color .15s}
+a.card:hover{border-color:var(--ink)}
+.card h3{font-size:18px;font-weight:600}
+.card .pill{font-size:13px;font-weight:500;padding:4px 10px;border-radius:999px;background:var(--soft);white-space:nowrap;align-self:start}
+.card p{grid-column:1/-1;margin:0;color:var(--mute);font-size:16px}
+.card.lead{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.card.lead p{color:color-mix(in srgb,var(--bg) 70%,var(--ink))}
+.card.lead .pill{background:#22c55e;color:#04210f}
+</style>
+<section id="building">
+  <h2>Building</h2>
+  <div class="cards">
+    <a class="card lead" href="https://calxmath.com/"><h3>Calx ↗</h3><span class="pill">500+ users · formerly RedPen AI</span><p>An AI tutor that won't hand you the answer. It asks the next right question. Solo-built, solo-secured, and now moving into calculus and linear algebra.</p></a>
+    <div class="card"><h3>AHRS flight data logger</h3><span class="pill">Hardware</span><p>An attitude reference system on an STM32 with an MPU-6050. Register-level I²C, no driver libraries, and fusion code written from scratch.</p></div>
+    <div class="card"><h3>Adaptive complementary filter</h3><span class="pill">Research</span><p>My own filter, tested head-to-head with standard complementary and Kalman filters under injected sensor faults. This is my AP Research capstone.</p></div>
+    <div class="card"><h3>Skytrace</h3><span class="pill">Open source</span><p>A desktop app that replays flight logs in 3D, with a glass-cockpit attitude indicator and telemetry plots.</p></div>
+    <div class="card"><h3>Waypoint navigation rover</h3><span class="pill">Autonomy</span><p>A GPS-guided ground rover, used to test guidance logic before anything flies.</p></div>
+  </div>
+</section>
+
+<style>
+.rows div{display:flex;justify-content:space-between;gap:20px;padding:14px 0;border-bottom:1px solid var(--line)}
+.rows div:first-child{border-top:1px solid var(--line)}
+.rows b{font-weight:500}
+.rows span{color:var(--mute);text-align:right;font-size:15px}
+</style>
+<section>
+  <h2>Track record</h2>
+  <div class="rows">
+    <div><b>NASA Stennis Space Center</b><span>Job shadow, 2023</span></div>
+    <div><b>VFW Voice of Democracy</b><span>District winner, 2026</span></div>
+    <div><b>Sleep in Heavenly Peace</b><span>Founding core team · 300+ beds built</span></div>
+    <div><b>Creative Computing Club</b><span>President, 3 years</span></div>
+    <div><b>Freelance web development</b><span>Client sites, including schools abroad</span></div>
+    <div><b>Boy Scouts of America</b><span>Senior Patrol Leader · Eagle project underway</span></div>
+  </div>
+</section>
+
+<style>
+.posts details{border-bottom:1px solid var(--line)}
+.posts details:first-child{border-top:1px solid var(--line)}
+.posts summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;padding:14px 0;min-height:44px;font-weight:500}
+.posts summary::-webkit-details-marker{display:none}
+.posts summary span{color:var(--mute);font-weight:400;font-size:15px;white-space:nowrap}
+.posts .body{padding:4px 0 20px;color:var(--mute)}
+</style>
+<section id="writing">
+  <h2>Writing</h2>
+  <div class="posts" id="posts"></div>
+</section>
+
+<style>
+.end{padding:80px 0 48px}
+.box{padding:32px;border-radius:20px;background:var(--soft)}
+.box h2{font-size:clamp(26px,4vw,34px);font-weight:700;letter-spacing:-.03em;margin-bottom:10px}
+.box p{color:var(--mute);margin-bottom:24px}
+.box .addr{display:block;margin-top:14px;color:var(--mute);font-size:15px}
+footer{display:flex;justify-content:space-between;gap:16px;margin-top:40px;color:var(--mute);font-size:14px}
+</style>
+<section class="end" id="contact">
+  <div class="box">
+    <h2>Let's build something.</h2>
+    <p>Research labs, founders, scholarship committees, or anyone working on flight systems: I answer every email.</p>
+    <a class="btn pri" href="mailto:jacksonaidenparker@gmail.com">Email me</a>
+    <span class="addr">jacksonaidenparker@gmail.com</span>
+  </div>
+  <footer><span>© 2026 Jackson Parker</span><span id="clock"></span></footer>
+</section>
+
+</main>
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const posts=[
+ ["Why I write firmware without libraries","Dec 2026",["The STM32 on my flight data logger has a vendor library that will talk to the IMU for me. I don’t use it. I read and write the I²C registers myself, straight out of the reference manual.",
+  "That’s slower. Much slower. A sensor read that takes one function call with the library took me an evening of reading datasheets, getting a bit order wrong, and staring at zeros. I also lost days to a cheap ST-Link clone that refused to flash, which no library would have fixed anyway.",
+  "But when the data finally came through, I knew exactly why it was right. I know what every byte on that bus means. When something breaks later, and on hardware something always breaks later, I won’t be guessing which layer of someone else’s code is lying to me.",
+  "I don’t think abstractions are bad. I use them everywhere in RedPen. But for the systems I want to spend my career on, the ones that tell an aircraft which way is up, I want to understand the whole stack at least once before I let anything hide it from me."]],
+ ["Racing my own filter against a Kalman filter","Dec 2026",["An IMU never tells you the truth on its own. The gyroscope is smooth but drifts. The accelerometer doesn’t drift, but it’s noisy and gets fooled every time the vehicle accelerates. Sensor fusion is the art of blending the two so their weaknesses cancel out.",
+  "The classic options are a complementary filter, which is simple and cheap, and a Kalman filter, which is principled and heavier. For my AP Research capstone I’m adding a third contender: an adaptive complementary filter I’m designing myself, one that shifts how much it trusts each sensor as conditions change.",
+  "The interesting question isn’t which filter wins on a clean day. It’s which one holds up when the sensors go bad. So I’m taking real flight logs from my AHRS build, injecting noise, bias and dropouts in software, and replaying the exact same degraded data through all three filters. That way every filter faces identical conditions, and the comparison is fair and reproducible.",
+  "I’ve also started emailing researchers who work on state estimation, which is a little terrifying. I don’t know yet whether my filter will win. That’s the point of running the experiment."]],
+ ['Why I built RedPen AI, and why I almost didn’t','May 2026',[
+  'Every AI tool I tried would just hand over the answer. Paste your math problem in, get the solution back in three seconds. Clean, fast, completely useless for actually learning anything. I kept thinking — this is exactly what a bad tutor does. A good tutor makes you struggle a little. They ask you questions instead of answering them. They know that the moment you arrive at something yourself, it sticks in a way that being handed it never does.',
+  'So I built RedPen AI. No team, no funding, no co-founder. Just me, a laptop, and a problem I was personally tired of. The almost-didn’t part is real too — there were at least three nights where I had working code that I deleted entirely because it wasn’t doing what I actually wanted. Not buggy. Just wrong in a harder-to-fix way. It was giving hints that were too close to answers.',
+  'It took me a while to figure out that the Socratic method isn’t about withholding information — it’s about asking the right question at the right moment. That’s what I was trying to encode. I think I got close.']],
+ ["How I actually deal with stress, no generic advice","May 2026",["AP classes, a solo software project, Scout commitments, nonprofit work, AV production for live events — it stacks up fast, and there’s no clean system that handles all of it. I’ve tried the productivity apps. I’ve tried the color-coded calendars. They work until they don’t, and then you’re stressed about your stress management system, which is somehow worse.",
+  "What actually works for me is embarrassingly simple. I go outside. Not for a run, not for a structured thing — just outside. A walk with no destination. Somewhere with a horizon if I can find one. There’s something about being somewhere physically large that resets your sense of proportion. Your problems don’t disappear, they just become the right size again.",
+  "After that I open one tab. Whatever’s most urgent. Not a list, not a priority matrix — just the one thing. I finish it or make real progress on it before I open anything else. The momentum from finishing anything, even something small, is the only thing that actually breaks an anxiety spiral for me.",
+  "Music helps too. Duvet by bôa or Aruarian Dance by Nujabes, headphones in, and suddenly the code that looked impossible starts making sense. I don’t fully understand why that works but I’ve stopped questioning it."]],
+ ['What NASA taught me about building things that matter','Apr 2026',[
+  'I got to do a job shadow at NASA’s Stennis Space Center in Mississippi — the facility where they test the rocket engines that actually get people into space. The RS-25 engines for Artemis. The same test stand that fired the Saturn V engines for Apollo. Standing next to that infrastructure in person is a different experience than reading about it. You feel the scale of it in your body before your brain catches up.',
+  'What struck me most wasn’t the technology — it was the patience. Everything at Stennis runs on extremely long timelines. Tests are planned years in advance. Every component is verified dozens of times before it goes anywhere near a vehicle. The people there have spent careers on individual subsystems.',
+  'It’s the exact opposite of the move-fast culture I usually operate in, and I think both approaches are right in their own contexts. For a rocket engine that has to work the first time, you take ten years. For a product that needs to find its users and evolve with them, you ship in three weeks and iterate.',
+  'The lesson I took home was about knowing which mode you’re in. High stakes with no recovery path — slow down, verify everything. Low stakes with fast feedback loops — ship it and learn.']],
+ ["I am a massive tech nerd, especially the analog stuff","Apr 2026",["I follow product releases the way some people follow sports. New keyboard switches, mechanical pencils, note-taking apps, productivity frameworks, paper planners, fountain pens — I consume all of it. I have opinions about all of it. My setup at any given time is a strange mix of cutting-edge and deliberately retro, and I think that tension is actually the interesting part.",
+  "There’s a version of productivity culture that’s entirely digital — everything in the cloud, everything searchable, everything synced. I understand the appeal. But there’s something the analog tools do that digital ones genuinely can’t replicate. Writing something by hand makes it stick differently. A physical notebook has no notifications, no battery, no latency — it’s just there.",
+  "My current carry is a daily use notepad and a Rotring 500 mechanical pencil I’ve been using for months. For reading I use a PocketBook e-reader, and there’s a Casio digital watch on my wrist that never needs charging beyond once a year.",
+  "The ideal isn’t one or the other — it’s knowing which tool to reach for when. Paper for thinking. Screen for building. That’s the system and I’m keeping it."]],
+ ['300 hours of service and what it actually means','Mar 2026',[
+  'The number sounds impressive until you do the math — 300 hours spread across several years of Scouting and volunteering isn’t a heroic sacrifice. It’s a Saturday morning here, a Saturday morning there. It’s showing up at a Sleep in Heavenly Peace build site with work gloves and not particularly knowing what you’re doing at first, and then figuring it out.',
+  'The beds SHP builds go to children who don’t have one. Building something that someone will sleep in tonight is a very different feeling from building something that lives on a server. Both matter. But one of them you can put your hands on.',
+  'I think the thing service hours actually teach you, if you let them, is that showing up is the hardest and most important part. Not the skill, not the knowledge — just being there consistently. That’s true for nonprofits and it’s true for code and it’s true for relationships.']],
+ ["Nujabes, Aphex Twin, and why music matters when you build","Feb 2026",["I’ve listened to Aruarian Dance probably five hundred times. I’ve listened to Avril 14th by Aphex Twin almost as many. They’re completely different pieces of music that do the same thing for me — they create a kind of mental space where the work happens more easily.",
+  "My current theory is that certain music occupies just enough of your brain to quiet the part that second-guesses everything, while leaving the part that actually solves problems completely free. Jazz does this. Ambient electronic does this. Music with lyrics usually doesn’t, at least not for me — the language processing competes with whatever I’m trying to write or design.",
+  "Nujabes has this quality where it’s emotionally present without being emotionally demanding. You feel something listening to it but it doesn’t require anything from you. Aphex Twin’s ambient work — Rhubarb, Stone in Focus, Lichen — is something else entirely. It’s more like weather than music. You don’t listen to it so much as exist inside it. I put it on when I need to think through something genuinely hard without interruption. It works every time."]],
+ ['What 6 years of coding actually taught me','Jan 2026',[
+  'I started young enough that I didn’t know it was supposed to be hard. That ignorance was genuinely useful. By the time I understood the complexity of what I was trying to learn, I was already through the hardest part of it.',
+  'The first thing six years taught me is that finishing something broken is more valuable than never starting something perfect. Every project I’ve shipped has had something wrong with it. A thing that exists and works imperfectly is infinitely more useful than a thing that only exists in a notes app.',
+  'The second thing is that the skill that matters most isn’t any specific language or framework — it’s being comfortable not knowing something yet. Technology changes fast enough that whatever you learned three years ago is already partially obsolete.',
+  'The third thing: the code is rarely the interesting part. The interesting part is the problem you’re trying to solve and whether you actually understand it well enough to make useful decisions about it.']],
+ ['On being a teenager who builds things seriously','Dec 2025',[
+  'People are surprised sometimes when they find out how old I am. There’s a cultural assumption that serious work happens at a certain age, after a certain amount of credentialing. I don’t think that assumption is useful or accurate, but I also don’t think it’s worth fighting. The better move is to just keep building things and let the work speak.',
+  'Being young has real advantages that don’t get talked about much. I can spend a weekend completely rebuilding something that isn’t working without it costing me anything except the weekend. The cost of being wrong is low, which means I can take more swings.',
+  'The standard for good work doesn’t change based on who made it. A useful tool is useful. A clear explanation is clear. A well-built thing is well-built. Age is the least interesting thing about a builder.']]
+];
+document.getElementById('posts').innerHTML=posts.map(([t,d,ps])=>`<details><summary>${esc(t)}<span>${d}</span></summary><div class="body">${ps.map(p=>`<p>${esc(p)}</p>`).join('')}</div></details>`).join('');
+const c=document.getElementById('clock');
+const tick=()=>{try{c.textContent=new Date().toLocaleTimeString('en-US',{timeZone:'America/Chicago',hour:'numeric',minute:'2-digit'})+' · Ocean Springs, MS'}catch(e){}};
+tick();setInterval(tick,30000);
+}
+</script>
+</body>
+</html>
